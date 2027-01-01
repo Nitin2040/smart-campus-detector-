@@ -1,0 +1,27 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache & artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Environment variables & secrets
+.env
+.env.*
+
+# Ultralytics detection outputs
+runs/
+
+# Model weights (auto-downloaded by Ultralytics)
+*.pt
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
